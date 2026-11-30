@@ -5,9 +5,15 @@ la ingeniera tech y de sonido del proyecto: leer esto antes de asesorar
 sobre equipo y actualizarlo cuando algo cambie. Cada instrumento tiene su
 propio archivo en `instrumentos/`.
 
-**Última actualización:** 2026-11-16
+**Última actualización:** 2026-11-30
 
 ## Retomar acá (16/11/2026)
+
+**30/11:** se armó un resumen del equipo para **Seba**: lo que tiene, el plan de compra (mixer y auriculares → primera
+1200 → segunda 1200), cómo tocar juntos y el evento. Sigue abierto: la SL-1200M3D de ML (fotos, accesorios, video y
+ofrecer menos), las preguntas a Pacson, la foto de la chapa de abajo de la 1700 y, para el restaurador, si se puede
+cancelar la vuelta automática de la 1700 y si el Stop levanta el brazo. En el K.O. también quedó algo abierto (ver
+[`instrumentos/ko-ii.md`](instrumentos/ko-ii.md), 23/11).
 
 **Última sesión (16/11):** se miró una **SL-1200M3D** en ML (2,5 M, 110 V, vendedor nuevo): buena para mezclar, pero
 cara. Ana le va a pedir foto de la etiqueta de abajo ("Made in Japan" y serial), qué accesorios trae y video del pitch
